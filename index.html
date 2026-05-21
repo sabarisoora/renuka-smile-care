@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Renuka Smile Care — Luxury cosmetic dental clinic in Mudichur. Smile makeovers, implants, whitening & family dentistry.">
+  <title>Renuka Smile Care | Luxury Dental Clinic, Mudichur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#home" class="nav__logo">
+      <img class="nav__logo-img" src="assets/logo-full.png" alt="Renuka Smile Care">
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#smile">Transformations</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="nav__cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Book Appointment
+      </a>
+      <button type="button" class="nav__burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__drawer" id="navDrawer">
+    <nav class="nav__menu" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#smile">Transformations</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa btn--block">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Book Appointment
+      </a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero__bg" role="img" aria-label="Expert dentist at Renuka Smile Care"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__ambient hero__ambient--1"></div>
+  <div class="hero__ambient hero__ambient--2"></div>
+  <div class="container hero__content reveal">
+    <h1>Smile With<br><em>Confidence Again.</em></h1>
+    <p class="hero__sub">Luxury dental care designed around comfort, precision, and lasting confidence.</p>
+    <div class="hero__actions">
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Book Appointment
+      </a>
+      <a href="tel:+918610348052" class="btn btn--glass call-btn">Call Now</a>
+    </div>
+    <div class="hero__stats">
+      <div><div class="hero__stat-val">2000+</div><div class="hero__stat-lbl">Patients</div></div>
+      <div><div class="hero__stat-val">4.9</div><div class="hero__stat-lbl">Rating</div></div>
+      <div><div class="hero__stat-val">10+</div><div class="hero__stat-lbl">Services</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about section-pad section--dark" id="about">
+  <div class="container about__grid">
+    <div class="about__img reveal">
+      <img src="assets/real/clinic-interior.webp" alt="Luxury clinic interior" width="800" height="600" loading="lazy">
+    </div>
+    <div class="reveal reveal-d1">
+      <span class="eyebrow eyebrow--light">About</span>
+      <h2 class="section-title section-title--light">Care that feels <em>personal</em></h2>
+      <p class="section-desc section-desc--light">A calm, premium clinic where advanced dentistry meets genuine warmth — so every visit feels clear, comfortable, and confident.</p>
+      <div class="about__points">
+        <div class="about__pt"><strong>Sterile &amp; safe</strong><span>Hospital-grade hygiene</span></div>
+        <div class="about__pt"><strong>Modern tech</strong><span>Precision diagnostics</span></div>
+        <div class="about__pt"><strong>Expert team</strong><span>Multispeciality care</span></div>
+        <div class="about__pt"><strong>Family welcome</strong><span>All ages</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="treatments section-pad section--soft" id="treatments">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Treatments</span>
+      <h2 class="section-title">Signature <em>services</em></h2>
+      <p class="section-desc">Six core treatments, delivered with luxury precision.</p>
+    </div>
+    <div class="treatments__grid">
+
+      <article class="treat-card reveal">
+        <div class="treat-card__img">
+          <img src="assets/root-canal.png.png" alt="Root canal treatment" loading="lazy">
+        </div>
+        <div class="treat-card__body">
+          <h3>Root Canal</h3>
+          <p>Save your natural tooth with gentle, modern rotary care.</p>
+          <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20enquire%20about%20Root%20Canal%20Treatment." target="_blank" rel="noopener" class="treat-card__link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="treat-card reveal reveal-d1">
+        <div class="treat-card__img">
+          <img src="assets/implant.png.png" alt="Dental implants" loading="lazy">
+        </div>
+        <div class="treat-card__body">
+          <h3>Dental Implants</h3>
+          <p>Permanent replacements that look and feel natural.</p>
+          <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20enquire%20about%20Dental%20Implants." target="_blank" rel="noopener" class="treat-card__link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="treat-card reveal reveal-d2">
+        <div class="treat-card__img">
+          <img src="assets/whitening.png.png" alt="Teeth whitening" loading="lazy">
+        </div>
+        <div class="treat-card__body">
+          <h3>Teeth Whitening</h3>
+          <p>Professional brightness, safely done in-clinic.</p>
+          <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20enquire%20about%20Teeth%20Whitening." target="_blank" rel="noopener" class="treat-card__link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="treat-card reveal">
+        <div class="treat-card__img">
+          <img src="assets/smile-makeover.png.png" alt="Smile makeover" loading="lazy">
+        </div>
+        <div class="treat-card__body">
+          <h3>Smile Makeover</h3>
+          <p>Complete transformation tailored to your features.</p>
+          <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20enquire%20about%20Smile%20Makeover." target="_blank" rel="noopener" class="treat-card__link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="treat-card reveal reveal-d1">
+        <div class="treat-card__img">
+          <img src="assets/aligners.png.png" alt="Clear aligners" loading="lazy">
+        </div>
+        <div class="treat-card__body">
+          <h3>Clear Aligners</h3>
+          <p>Straighten discreetly without metal braces.</p>
+          <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20enquire%20about%20Clear%20Aligners." target="_blank" rel="noopener" class="treat-card__link">Enquire →</a>
+        </div>
+      </article>
+
+      <article class="treat-card reveal reveal-d2">
+        <div class="treat-card__img">
+          <img src="assets/kids-dentistry.png.png" alt="Kids dentistry" loading="lazy">
+        </div>
+        <div class="treat-card__body">
+          <h3>Kids Dentistry</h3>
+          <p>Gentle pediatric care that builds lifelong trust.</p>
+          <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20enquire%20about%20Pediatric%20Dentistry." target="_blank" rel="noopener" class="treat-card__link">Enquire →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="why section-pad section--soft" id="why-us">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow eyebrow--center">Why us</span>
+      <h2 class="section-title">The <em>difference</em></h2>
+      <p class="section-desc">Premium care built on comfort, clarity, and clinical excellence.</p>
+    </div>
+    <div class="why__grid">
+      <div class="why-card reveal">
+        <span class="why-card__label">Comfort</span>
+        <h3>Painless care</h3>
+        <p>Gentle techniques and modern anaesthesia for a calm, stress-free visit.</p>
+      </div>
+      <div class="why-card reveal reveal-d1">
+        <span class="why-card__label">Expertise</span>
+        <h3>Precision dentistry</h3>
+        <p>Digital diagnostics and skilled specialists for accurate, lasting results.</p>
+      </div>
+      <div class="why-card reveal reveal-d2">
+        <span class="why-card__label">Trust</span>
+        <h3>Transparent care</h3>
+        <p>Clear treatment plans and honest pricing — no surprises, ever.</p>
+      </div>
+      <div class="why-card reveal reveal-d3">
+        <span class="why-card__label">Access</span>
+        <h3>Effortless booking</h3>
+        <p>WhatsApp appointments with flexible slots that fit your schedule.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="transform section-pad section--dark" id="smile">
+  <div class="container transform__inner">
+    <div class="transform__head reveal">
+      <span class="eyebrow eyebrow--light eyebrow--center">Transformations</span>
+      <h2 class="section-title section-title--light">Real <em>Transformations</em></h2>
+      <p class="section-desc section-desc--light" style="margin:0 auto;text-align:center">Verified veneer results — crafted for natural, lasting beauty.</p>
+    </div>
+    <div class="transform__frame reveal reveal-d1">
+      <img src="assets/real/transformation.png" alt="Real smile transformation results" width="920" height="518" loading="lazy" decoding="async">
+    </div>
+    <div class="transform__cta reveal reveal-d2">
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20know%20about%20Smile%20Makeover." target="_blank" rel="noopener" class="btn btn--wa">Discuss your transformation</a>
+    </div>
+  </div>
+</section>
+
+<section class="trust section-pad section--soft" id="testimonials">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow eyebrow--center">Reviews</span>
+      <h2 class="section-title">Patient <em>voices</em></h2>
+    </div>
+    <div class="testi__grid">
+
+      <article class="testi-card reveal">
+        <div class="testi-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testi-card__text">"Very painless and professional."</p>
+        <p class="testi-card__name">— Priya S.</p>
+      </article>
+
+      <article class="testi-card reveal reveal-d1">
+        <div class="testi-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testi-card__text">"Implants look completely natural."</p>
+        <p class="testi-card__name">— Ramesh K.</p>
+      </article>
+
+      <article class="testi-card reveal reveal-d2">
+        <div class="testi-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testi-card__text">"My daughter felt calm the entire visit."</p>
+        <p class="testi-card__name">— Anitha R.</p>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testi-card__text">"Best smile makeover decision I made."</p>
+        <p class="testi-card__name">— Kavitha M.</p>
+      </article>
+
+      <article class="testi-card reveal reveal-d1">
+        <div class="testi-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testi-card__text">"Emergency care on a Sunday — so grateful."</p>
+        <p class="testi-card__name">— Vijay N.</p>
+      </article>
+
+      <article class="testi-card reveal reveal-d2">
+        <div class="testi-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testi-card__text">"Clear aligners — smooth from day one."</p>
+        <p class="testi-card__name">— Sathya P.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta section-pad section--dark" id="book">
+  <div class="container cta__inner reveal">
+    <span class="eyebrow eyebrow--light eyebrow--center">Book</span>
+    <h2 class="section-title">Your smile awaits</h2>
+    <p class="section-desc">One message on WhatsApp. Under a minute to book.</p>
+    <div class="cta__actions">
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa">Book on WhatsApp</a>
+      <a href="tel:+918610348052" class="btn btn--glass">+91 86103 48052</a>
+    </div>
+  </div>
+</section>
+
+<section class="gallery section-pad section--light" id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Clinic life</span>
+      <h2 class="section-title">Inside <em>Renuka</em></h2>
+    </div>
+    <div class="gallery__editorial">
+      <figure class="gallery__cell gallery__cell--clinic reveal">
+        <img src="assets/real/clinic-interior.webp" alt="Premium clinic interior" width="800" height="600" loading="lazy" decoding="async">
+      </figure>
+      <figure class="gallery__cell gallery__cell--doctor reveal reveal-d1">
+        <img src="assets/real/doctor-main.jpeg" alt="Lead dentist at Renuka Smile Care" width="800" height="600" loading="lazy" decoding="async">
+      </figure>
+      <figure class="gallery__cell gallery__cell--kid reveal reveal-d2">
+        <img src="assets/real/happy-kid.jpg" alt="Happy child at the clinic" width="800" height="600" loading="lazy" decoding="async">
+      </figure>
+      <figure class="gallery__cell gallery__cell--patient reveal reveal-d1">
+        <img src="assets/real/happy-family-gift.webp" alt="Happy patients" width="800" height="600" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact section-pad section--soft" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Visit</span>
+      <h2 class="section-title">Find us in <em>Mudichur</em></h2>
+    </div>
+    <div class="contact__grid">
+      <div class="reveal">
+        <a href="https://maps.google.com/?q=Plot+No+12+E+B+Colony+Mudichur+Main+Road+Mudichur" target="_blank" rel="noopener" class="contact__item">
+          <div>
+            <span class="contact__label">Address</span>
+            <span class="contact__val">Plot No. 12, E B Colony, Mudichur Main Road, Mudichur</span>
+          </div>
+        </a>
+        <a href="tel:+918610348052" class="contact__item">
+          <div>
+            <span class="contact__label">Phone</span>
+            <span class="contact__val">+91 86103 48052</span>
+          </div>
+        </a>
+        <div class="timings">
+          <h4>Hours</h4>
+          <div class="timings__row"><span>Mon – Sat</span><span>9 AM – 8 PM</span></div>
+          <div class="timings__row"><span>Sunday</span><span>10 AM – 2 PM</span></div>
+        </div>
+      </div>
+      <div class="map reveal reveal-d1">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.003!2d80.073!3d12.9183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d4dcd7c2a45%3A0x5e5e4e5f5e5e4e5f!2sMudichur%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1699000000000!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Clinic location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <a href="#home" class="footer__brand">
+          <img class="footer__icon" src="assets/logo-icon.png" alt="" width="48" height="48">
+          <div class="footer__brand-text">
+            <span class="footer__name">Renuka Smile Care</span>
+            <span class="footer__sub">Multispeciality Dental · Mudichur</span>
+          </div>
+        </a>
+        <p class="footer__tagline">Luxury dental care in Chennai — comfort, precision, and smiles that last.</p>
+        <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa btn--sm footer__wa">Book on WhatsApp</a>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 Renuka Smile Care · Plot No. 12, E B Colony, Mudichur Main Road, Mudichur</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <a href="tel:+918610348052" class="btn btn--outline-dark">Call</a>
+  <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    Book Appointment
+  </a>
+</div>
+
+<a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="fab-wa" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
